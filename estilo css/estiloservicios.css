@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000000;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* SECCIÓN PRINCIPAL */
+
+.servicios {
+    position: relative;
+    width: 100%;
+    padding: 45px 5% 55px;
+    background:
+        radial-gradient(ellipse at top, #30230d 0%, #0b0905 40%, #000000 80%);
+    overflow: hidden;
+}
+
+/* DETALLES DECORATIVOS */
+
+.servicios::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 180px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #F5D76E, #D4AF37, transparent);
+}
+
+.servicios::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, #996515, #F5D76E, #D4AF37, #996515);
+}
+
+/* ENCABEZADO */
+
+.servicios h1 {
+    font-family: 'Cinzel', serif;
+    color: #F5D76E;
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: 5px;
+    text-align: center;
+    margin-bottom: 12px;
+    text-shadow: 0 0 15px #D4AF3770;
+}
+
+.descripcion {
+    color: #FFFFFF;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.8;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+/* DISTRIBUCIÓN DE LAS IMÁGENES */
+
+.fila-servicios {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    max-width: 1150px;
+    margin: 0 auto 35px;
+}
+
+/* ELEMENTOS DE CADA SERVICIO */
+
+.servicio {
+    position: relative;
+    text-align: center;
+    padding: 9px;
+    background: linear-gradient(145deg, #1d170b, #080808);
+    border: 1px solid #996515;
+    border-radius: 5px;
+    transition: all 0.4s ease;
+}
+
+/* MARCO DORADO DE IMAGEN */
+
+.servicio img {
+    width: 100%;
+    height: 175px;
+    display: block;
+    object-fit: cover;
+    border: 1px solid #D4AF37;
+    border-radius: 3px;
+    transition: all 0.4s ease;
+}
+
+/* NOMBRES DE LOS SERVICIOS */
+
+.servicio h2 {
+    font-family: 'Cinzel', serif;
+    color: #F5D76E;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-top: 15px;
+    padding-bottom: 8px;
+    position: relative;
+}
+
+/* LÍNEA DECORATIVA */
+
+.servicio h2::after {
+    content: "";
+    display: block;
+    width: 45px;
+    height: 2px;
+    margin: 8px auto 0;
+    background: linear-gradient(90deg, #996515, #F5D76E);
+    transition: width 0.4s ease;
+}
+
+/* EFECTO AL PASAR EL CURSOR */
+
+.servicio:hover {
+    transform: translateY(-8px);
+    border-color: #F5D76E;
+    box-shadow:
+        0 8px 25px #D4AF3735,
+        0 0 12px #F5D76E25;
+}
+
+.servicio:hover img {
+    border-color: #F5D76E;
+    filter: brightness(1.12);
+}
+
+.servicio:hover h2::after {
+    width: 90px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .servicios {
+        padding: 35px 4%;
+    }
+
+    .fila-servicios {
+        gap: 18px;
+    }
+
+    .servicio img {
+        height: 135px;
+    }
+
+    .servicio h2 {
+        font-size: 13px;
+    }
+
+    .servicios h1 {
+        font-size: 27px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .fila-servicios {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .servicio img {
+        height: 120px;
+    }
+
+    .servicio h2 {
+        font-size: 11px;
+    }
+
+    .descripcion {
+        font-size: 12px;
+    }
+}

@@ -1,0 +1,41 @@
+/* FOOTER YARASCA EVENTOS */
+.footer-yarasca {
+    width: 100%;
+    background-color: #000000;
+    border-top: 2px solid #D4AF37;
+    padding: 18px 10px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.footer-contenido h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: #D4AF37;
+    margin: 0 0 7px 0;
+    letter-spacing: 0.5px;
+}
+
+.footer-contenido p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 600px) {
+    .footer-yarasca {
+        padding: 15px 8px;
+    }
+
+    .footer-contenido h3 {
+        font-size: 13px;
+    }
+
+    .footer-contenido p {
+        font-size: 11px;
+    }
+}
